@@ -1,0 +1,7 @@
+{
+  "name": "Boxigo-Style Packers & Movers",
+  "description": "A high-conversion, production-ready frontend for a Packers & Movers business featuring a modern logistics UI, mobile-first design, and professional trust-building sections.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
